@@ -1,6 +1,6 @@
 # TP integrador — Riesgo de diabetes para una obra social
 
-Implementación de modelos de aprendizaje automático (UBA Posgrado, 2026). Dataset: Pima Indians Diabetes (NIDDK, Kaggle).
+Implementación de modelos de aprendizaje automático (Maestría en Análisis y gestión de datos en las organizaciones). Dataset: Pima Indians Diabetes (NIDDK, Kaggle).
 
 ## Estructura
 - `data/diabetes.csv`: dataset original (768 pacientes).
