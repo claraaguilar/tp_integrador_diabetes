@@ -1,0 +1,2 @@
+fecha_hora,archivo_de_entrada,casos,casos_con_valores_fuera_de_rango,porcentaje_ceros_Glucose,porcentaje_ceros_BloodPressure,porcentaje_ceros_SkinThickness,porcentaje_ceros_Insulin,porcentaje_ceros_BMI
+2026-12-01T22:23:18,data/lote_produccion.csv,154,0,0.0,1.9,28.6,51.3,0.6

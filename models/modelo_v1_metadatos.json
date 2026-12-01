@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "umbral": 0.33,
+  "fecha_de_entrenamiento": "2026-12-01T22:23:17",
+  "pacientes_de_entrenamiento": 429,
+  "pacientes_de_evaluacion": 185,
+  "positivos_en_evaluacion": 64,
+  "desempeno_offline": {
+    "umbral": 0.33,
+    "recall": 0.859375,
+    "precision": 0.6111111111111112,
+    "falsos negativos": 9.0,
+    "falsos positivos": 35.0,
+    "costo cada 100 pacientes": 33.513513513513516,
+    "auc": 0.8383264462809916
+  }
+}
